@@ -33,11 +33,11 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 *To be replaced by students own screenshot*   
 
-![Enrolments Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/images/App%20Enrollment.png)    
+![Enrolments Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app211-enrollments/tests/test%201.png)    
 
 *To be replaced by a link to the students own text file*  
 
-[Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app211-enrollments/tests/App%20enrollment%20stage%201.txt)
+[Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app211-enrollments/tests/Tests01.txt)
 
 ## New Requirements
 1. A new class called Module and create a suitable constructor
