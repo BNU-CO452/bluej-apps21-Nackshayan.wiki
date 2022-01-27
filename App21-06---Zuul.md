@@ -72,8 +72,6 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 19 | Look Inside Room after Taking Item | "Go Home" from valley | Prints a list of items in the current room, in this case, "NONE" | Works as expected |-|
 | 20 | Look Inside Room after Dropping Item | "look" (after dropping the backpack) | Prints a list of items in the current room, in this case, "BACKPACK" | Works as expected |-|
 | 21 | Take Consumable Item | "take water" inside the office | Increases player's energy level by 25 | Works as expected |-|
-
-After making the above change, it now works properly by setting the energy level to 100 if taking the consumable will cause the player to go over. |
 | 22 | Take Valuable Item | "take phone" inside the studio | Increases player's score by 45 |Works as expected  |- |
 | 23 | Show Current Status| "status" | "status" | Works as expected | -|
 | 24 | Enter Locked Classroom (unsuccessful) | "go west" from the lab with key not in inventory | "go west" from the lab with key not in inventory | Works as expected |- |
