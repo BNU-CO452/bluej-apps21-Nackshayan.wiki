@@ -73,7 +73,7 @@ Test 2 (after fix) passed: Now works as expected |  | |
 | 18 | View Inventory after Dropping Item | "items" (after dropping the backpack) | Prints a list of items currently in the player's inventory, in this case, it'll just have nothing | Works as expected | |
 | 19 | Look Inside Room after Taking Item | "Go Home" from valley | Prints a list of items in the current room, in this case, "NONE" | Works as expected | |
 | 20 | Look Inside Room after Dropping Item | "look" (after dropping the backpack) | Prints a list of items in the current room, in this case, "BACKPACK" | Works as expected | |
-| 21 | Take Consumable Item | "take water" inside the office | Increases player's energy level by 25 | Works as expected | While this does work, the player's energy level will surpass 100 even though the game's maximum energy level should be set to 100. To fix this, I'll need to add a check when picking consumables up so if the player's current energy level will go above 100 if picked up, it'll just set it to 100 instead.
+| 21 | Take Consumable Item | "take water" inside the office | Increases player's energy level by 25 | Works as expected | |
 
 After making the above change, it now works properly by setting the energy level to 100 if taking the consumable will cause the player to go over. |
 | 22 | Take Valuable Item | "take phone" inside the studio | Increases player's score by 45 |Works as expected  | |
