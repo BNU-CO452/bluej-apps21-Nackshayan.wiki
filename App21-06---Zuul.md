@@ -81,12 +81,12 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 28 | Quit Game | "quit" | Prints goodbye message and stops the game | Works as expected |- |
 
 ### Blackbox test PDF
-*[TEST 1](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%201.pdf)
-*[TEST 2](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%202.pdf)
-*[TEST 3](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%203.pdf)
-*[TEST 4](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%204.pdf)
-*[TEST 5](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%205.pdf)
-[Tests 01-09](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%205.pdf)
+[TEST 1](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%201.pdf)
+[TEST 2](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%202.pdf)
+[TEST 3](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%203.pdf)
+[TEST 4](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%204.pdf)
+[TEST 5](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%205.pdf)
+
 
    
 ## Game Walkthroughs (Testing 40% of total)
