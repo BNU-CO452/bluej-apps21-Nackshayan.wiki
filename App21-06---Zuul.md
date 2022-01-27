@@ -79,6 +79,14 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 26 | Game Over | Moving between different rooms until player's energy level drops to 0 | Alert the player that they've run out of energy and the game is over, then exit | Works as expected |- |
 | 27 | Winning the Game | Pick up all the valuables to reach the score of 200 (the current winning threshold) and before the energy level drops to 0 | Pick up all the valuables to reach the score of 200 (the current winning threshold) and before the energy level drops to 0 | Works as expected |- |
 | 28 | Quit Game | "quit" | Prints goodbye message and stops the game | Works as expected |- |
+
+### Blackbox test PDF
+![Zuul Starting Locations](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
+![Zuul Starting Locations](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
+![Zuul Starting Locations](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
+![Zuul Starting Locations](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
+![Zuul Starting Locations](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
+
    
 ## Game Walkthroughs (Testing 40% of total)
 
