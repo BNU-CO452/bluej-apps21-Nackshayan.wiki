@@ -88,6 +88,13 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 [TEST 5](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%205.pdf)
 
 
+* [Tests 01-09](https://github.com/BNU-CO452-JasonH/App06-Zuul/blob/main/App06%20Test%201-9.pdf)
+* [Tests 10-20](https://github.com/BNU-CO452-JasonH/App06-Zuul/blob/main/App06%20Test%2010-20.pdf)
+* [Tests 21-26](https://github.com/BNU-CO452-JasonH/App06-Zuul/blob/main/App06%20Test%2021-26.pdf)
+* [Test 27](https://github.com/BNU-CO452-JasonH/App06-Zuul/blob/main/App06%20Test%2027.pdf)
+* [Test 28](https://github.com/BNU-CO452-JasonH/App06-Zuul/blob/main/App06%20Test%2028.pdf)
+
+
    
 ## Game Walkthroughs (Testing 40% of total)
 
