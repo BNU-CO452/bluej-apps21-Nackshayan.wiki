@@ -51,36 +51,36 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Outside  | "go south" | Enter Lab | Works as expected and energy level decreases by 10 | |    
-| 02 | West from Outside | "go west"|Enter Pub | Works as expected and energy level decreases by 10 | |    
-| 03 | East from Outside | "go east" | "go east" | Works as expected and energy level decreases by 10 | |
-| 04 | North from Outside | "go north" | Enter Field | Works as expected and energy level decreases by 10 | |
-| 05 | Wrong Direction | "go above" | Error message (e.g. "Invalid direction") | Works as expected   | |
-| 06 | No Direction | "go"| Error message: "Go where?" |Works as expected  | |
-| 07 | Blank Input | "-" | Error message: "I don't know what you mean..." | Works as expected | |
-| 08 |Display Commands and Instructions | "help" |Prints command list and the instructions for the game| Works as expected | |
-| 09 |Look Inside Room |"look" |Prints a list of items in the current room | Works as expected | |
-| 10 | Take Item | "take backpack" when outside | Picks up the backpack and stores it in the player's inventory |Works as expected | |
-| 11 | Take Item with No Item Specified | "take"| Error message: "Take what?" | Works as expected | |
+| 01 | South from Outside  | "go south" | Enter Lab | Works as expected and energy level decreases by 10 |-|    
+| 02 | West from Outside | "go west"|Enter Pub | Works as expected and energy level decreases by 10 |- |    
+| 03 | East from Outside | "go east" | "go east" | Works as expected and energy level decreases by 10 |- |
+| 04 | North from Outside | "go north" | Enter Field | Works as expected and energy level decreases by 10 |-|
+| 05 | Wrong Direction | "go above" | Error message (e.g. "Invalid direction") | Works as expected   |- |
+| 06 | No Direction | "go"| Error message: "Go where?" |Works as expected  |- |
+| 07 | Blank Input | "-" | Error message: "I don't know what you mean..." | Works as expected |- |
+| 08 |Display Commands and Instructions | "help" |Prints command list and the instructions for the game| Works as expected |- |
+| 09 |Look Inside Room |"look" |Prints a list of items in the current room | Works as expected |- |
+| 10 | Take Item | "take backpack" when outside | Picks up the backpack and stores it in the player's inventory |Works as expected |- |
+| 11 | Take Item with No Item Specified | "take"| Error message: "Take what?" | Works as expected |- |
 | 12 | Take Invalid Item (doesn't exist) | "take chair" | Error message: "Invalid choice. This item does not exist in this room." | Works as expected | |
-| 13 | Drop Item | "drop backpack" with backpack currently in inventory | Drops the backpack in the current room | Works as expected | |
-| 14 |Drop Item with no Item Specified | Drop Item with no Item Specified | Works as expected |  | |
-| 15 | Drop Invalid Item (not in inventory) | Drop Invalid Item (not in inventory) | Drop Invalid Item (not in inventory) | Works as expected | |
-| 16 | View Inventory with No Items Taken | "items" | Prints a list of items currently in the player's inventory, in this case, it'll have nothing | Works as expected  | |
-| 17 | View Inventory with Item Taken | "items" (after picking up the backpack when outside) | "items" (after picking up the backpack when outside) | Works as expected | |
-| 18 | View Inventory after Dropping Item | "items" (after dropping the backpack) | Prints a list of items currently in the player's inventory, in this case, it'll just have nothing | Works as expected | |
-| 19 | Look Inside Room after Taking Item | "Go Home" from valley | Prints a list of items in the current room, in this case, "NONE" | Works as expected | |
-| 20 | Look Inside Room after Dropping Item | "look" (after dropping the backpack) | Prints a list of items in the current room, in this case, "BACKPACK" | Works as expected | |
-| 21 | Take Consumable Item | "take water" inside the office | Increases player's energy level by 25 | Works as expected | |
+| 13 | Drop Item | "drop backpack" with backpack currently in inventory | Drops the backpack in the current room | Works as expected |- |
+| 14 |Drop Item with no Item Specified | Drop Item with no Item Specified | Works as expected |-|
+| 15 | Drop Invalid Item (not in inventory) | Drop Invalid Item (not in inventory) | Drop Invalid Item (not in inventory) | Works as expected |- |
+| 16 | View Inventory with No Items Taken | "items" | Prints a list of items currently in the player's inventory, in this case, it'll have nothing | Works as expected  |- |
+| 17 | View Inventory with Item Taken | "items" (after picking up the backpack when outside) | "items" (after picking up the backpack when outside) | Works as expected |- |
+| 18 | View Inventory after Dropping Item | "items" (after dropping the backpack) | Prints a list of items currently in the player's inventory, in this case, it'll just have nothing | Works as expected |- |
+| 19 | Look Inside Room after Taking Item | "Go Home" from valley | Prints a list of items in the current room, in this case, "NONE" | Works as expected |-|
+| 20 | Look Inside Room after Dropping Item | "look" (after dropping the backpack) | Prints a list of items in the current room, in this case, "BACKPACK" | Works as expected |-|
+| 21 | Take Consumable Item | "take water" inside the office | Increases player's energy level by 25 | Works as expected |-|
 
 After making the above change, it now works properly by setting the energy level to 100 if taking the consumable will cause the player to go over. |
-| 22 | Take Valuable Item | "take phone" inside the studio | Increases player's score by 45 |Works as expected  | |
-| 23 | Show Current Status| "status" | "status" | Works as expected | |
-| 24 | Enter Locked Classroom (unsuccessful) | "go west" from the lab with key not in inventory | "go west" from the lab with key not in inventory | Works as expected | |
-| 25 | Enter Locked Classroom (successful) |"go west" from the lab with key in inventory | Print "You use the key to unlock the classroom door." and enter classroom | Works as expected | |
-| 26 | Game Over | Moving between different rooms until player's energy level drops to 0 | Alert the player that they've run out of energy and the game is over, then exit | Works as expected | |
-| 27 | Winning the Game | Pick up all the valuables to reach the score of 200 (the current winning threshold) and before the energy level drops to 0 | Pick up all the valuables to reach the score of 200 (the current winning threshold) and before the energy level drops to 0 | Works as expected | |
-| 28 | Quit Game | "quit" | Prints goodbye message and stops the game | Works as expected | |
+| 22 | Take Valuable Item | "take phone" inside the studio | Increases player's score by 45 |Works as expected  |- |
+| 23 | Show Current Status| "status" | "status" | Works as expected | -|
+| 24 | Enter Locked Classroom (unsuccessful) | "go west" from the lab with key not in inventory | "go west" from the lab with key not in inventory | Works as expected |- |
+| 25 | Enter Locked Classroom (successful) |"go west" from the lab with key in inventory | Print "You use the key to unlock the classroom door." and enter classroom | Works as expected | -|
+| 26 | Game Over | Moving between different rooms until player's energy level drops to 0 | Alert the player that they've run out of energy and the game is over, then exit | Works as expected |- |
+| 27 | Winning the Game | Pick up all the valuables to reach the score of 200 (the current winning threshold) and before the energy level drops to 0 | Pick up all the valuables to reach the score of 200 (the current winning threshold) and before the energy level drops to 0 | Works as expected |- |
+| 28 | Quit Game | "quit" | Prints goodbye message and stops the game | Works as expected |- |
    
 ## Game Walkthroughs (Testing 40% of total)
 
