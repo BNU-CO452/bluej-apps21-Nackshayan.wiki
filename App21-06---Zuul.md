@@ -81,11 +81,11 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 28 | Quit Game | "quit" | Prints goodbye message and stops the game | Works as expected |- |
 
 ### Blackbox test PDF
-*[PDF](file:///C:/Users/Nackshayan/Desktop/bluej-apps21-Nackshayan/app216-zuul/Java%20Printing%201.pdf)
-*[PDF](file:///C:/Users/Nackshayan/Desktop/bluej-apps21-Nackshayan/app216-zuul/Java%20Printing%202.pdf)
-*[PDF](file:///C:/Users/Nackshayan/Desktop/bluej-apps21-Nackshayan/app216-zuul/Java%20Printing%203.pdf)
-*[PDF](file:///C:/Users/Nackshayan/Desktop/bluej-apps21-Nackshayan/app216-zuul/Java%20Printing%204.pdf)
-*[PDF](file:///C:/Users/Nackshayan/Desktop/bluej-apps21-Nackshayan/app216-zuul/Java%20Printing%205.pdf)
+*[PDF]("C:\Users\Nackshayan\Desktop\bluej-apps21-Nackshayan\app216-zuul\Java Printing 1.pdf")
+*[PDF]("C:\Users\Nackshayan\Desktop\bluej-apps21-Nackshayan\app216-zuul\Java Printing 2.pdf")
+*[PDF]("C:\Users\Nackshayan\Desktop\bluej-apps21-Nackshayan\app216-zuul\Java Printing 3.pdf")
+*[PDF]("C:\Users\Nackshayan\Desktop\bluej-apps21-Nackshayan\app216-zuul\Java Printing 4.pdf")
+*[PDF]("C:\Users\Nackshayan\Desktop\bluej-apps21-Nackshayan\app216-zuul\Java Printing 5.pdf")
 
    
 ## Game Walkthroughs (Testing 40% of total)
