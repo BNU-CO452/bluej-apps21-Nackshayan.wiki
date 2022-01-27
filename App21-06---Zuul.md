@@ -58,7 +58,7 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 05 | Wrong Direction | "go above" | Error message (e.g. "Invalid direction") | Works as expected   | |
 | 06 | No Direction | "go"| Error message: "Go where?" |Works as expected  | |
 | 07 | Blank Input | "-" | Error message: "I don't know what you mean..." | Works as expected | |
-| 08 |Display Commands and Instructions | "Go Home" from valley |Works as expected|  | |
+| 08 |Display Commands and Instructions | "help" |Prints command list and the instructions for the game| Works as expected | |
 | 09 |Look Inside Room |"look" |Prints a list of items in the current room | Works as expected | |
 | 10 | Take Item | "take backpack" when outside | Picks up the backpack and stores it in the player's inventory |Works as expected	  | |
 | 11 | Take Item with No Item Specified | "take"| Error message: "Take what?" | Works as expected | |
