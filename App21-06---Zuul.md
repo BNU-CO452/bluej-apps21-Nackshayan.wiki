@@ -81,18 +81,12 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 28 | Quit Game | "quit" | Prints goodbye message and stops the game | Works as expected |- |
 
 ### Blackbox test PDF
-[TEST 1](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%201.pdf)
-[TEST 2](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%202.pdf)
-[TEST 3](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%203.pdf)
-[TEST 4](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%204.pdf)
-[TEST 5](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%205.pdf)
 
-
-* [Tests 01-09](https://github.com/BNU-CO452-JasonH/App06-Zuul/blob/main/App06%20Test%201-9.pdf)
-* [Tests 10-20](https://github.com/BNU-CO452-JasonH/App06-Zuul/blob/main/App06%20Test%2010-20.pdf)
-* [Tests 21-26](https://github.com/BNU-CO452-JasonH/App06-Zuul/blob/main/App06%20Test%2021-26.pdf)
-* [Test 27](https://github.com/BNU-CO452-JasonH/App06-Zuul/blob/main/App06%20Test%2027.pdf)
-* [Test 28](https://github.com/BNU-CO452-JasonH/App06-Zuul/blob/main/App06%20Test%2028.pdf)
+* [Tests 1](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%201.pdf)
+* [Tests 2](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%202.pdf)
+* [Tests 3](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%203.pdf)
+* [Test 4](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%204.pdf)
+* [Test 5](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app216-zuul/Java%20Printing%205.pdf)
 
 
    
