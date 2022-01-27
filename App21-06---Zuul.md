@@ -60,16 +60,14 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 07 | Blank Input | "-" | Error message: "I don't know what you mean..." | Works as expected | |
 | 08 |Display Commands and Instructions | "help" |Prints command list and the instructions for the game| Works as expected | |
 | 09 |Look Inside Room |"look" |Prints a list of items in the current room | Works as expected | |
-| 10 | Take Item | "take backpack" when outside | Picks up the backpack and stores it in the player's inventory |Works as expected	  | |
+| 10 | Take Item | "take backpack" when outside | Picks up the backpack and stores it in the player's inventory |Works as expected | |
 | 11 | Take Item with No Item Specified | "take"| Error message: "Take what?" | Works as expected | |
 | 12 | Take Invalid Item (doesn't exist) | "take chair" | Error message: "Invalid choice. This item does not exist in this room." | Works as expected | |
 | 13 | Drop Item | "drop backpack" with backpack currently in inventory | Drops the backpack in the current room | Works as expected | |
-| 14 |Drop Item with no Item Specified | Drop Item with no Item Specified | Test 1 failed: NullPointerException occurred and caused the game to crash 
-
-Test 2 (after fix) passed: Now works as expected |  | |
+| 14 |Drop Item with no Item Specified | Drop Item with no Item Specified | Works as expected |  | |
 | 15 | Drop Invalid Item (not in inventory) | Drop Invalid Item (not in inventory) | Drop Invalid Item (not in inventory) | Works as expected | |
 | 16 | View Inventory with No Items Taken | "items" | Prints a list of items currently in the player's inventory, in this case, it'll have nothing | Works as expected  | |
-| 17 | View Inventory with Item Taken | "items" (after picking up the backpack when outside) | "items" (after picking up the backpack when outside) | Works as expected | |"look" (after picking up the backpack when outside)
+| 17 | View Inventory with Item Taken | "items" (after picking up the backpack when outside) | "items" (after picking up the backpack when outside) | Works as expected | |
 | 18 | View Inventory after Dropping Item | "items" (after dropping the backpack) | Prints a list of items currently in the player's inventory, in this case, it'll just have nothing | Works as expected | |
 | 19 | Look Inside Room after Taking Item | "Go Home" from valley | Prints a list of items in the current room, in this case, "NONE" | Works as expected | |
 | 20 | Look Inside Room after Dropping Item | "look" (after dropping the backpack) | Prints a list of items in the current room, in this case, "BACKPACK" | Works as expected | |
