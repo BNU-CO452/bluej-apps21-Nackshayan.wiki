@@ -61,7 +61,7 @@ You may want to use the **StockDemo** class to add more products to the stock to
 
 ## Program Design
 ### UML: Use Case Diagram
-![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
+![UML: Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app214-Stock/diagrams/App%20214%20Use%20Case.PNG)
 
 ### UML: Class Diagram (10 marks)
 
@@ -72,7 +72,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must replace this UML diagram with their own class diagram!*
 
-![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Class%20Diagram1.jpg)   
+![UML: Class Diagram](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app214-Stock/diagrams/App%20214%20diagram.PNG)   
 ## Testing
 
 ### Black Box Testing (10 marks)
@@ -81,22 +81,23 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed |  | |
-| 02 | Quit App | "quit" | Application ends |  | |
-| 03 | Add Product | "add", new ID and name | Product added |  | |
-| 04 | Add Product | "add", existing ID | Error Message |  | |
-| 05 | Remove Product | "remove", existing ID | Product Removed |  | |
-| 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
-| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |  | |
-| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
+| 01 | Print products | "print" | 10 Products printed | 10 Products printed  | |
+| 02 | Quit App | "quit" | Application ends | Application ends | |
+| 03 | Add Product | "add", new ID and name | Product added | Product added  | |
+| 04 | Add Product | "add", existing ID | Error Message | Error Message | |
+| 05 | Remove Product | "remove", existing ID | Product Removed |Product Removed  | |
+| 06 | Remove Product | "remove", non-existing ID | Error Message |Error Message  | |
+| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | Stock increased by 4 | |
+| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 | Stock decreased by 4 | |
+| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |Products that match "xxx"  | |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | List of low stock products  | |
+| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | List of products re-stocked | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 6.txt]()   
-[Tests 7 to 11.txt]()   
+[Tests 1.txt](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app214-Stock/tests/Java%20Printing%201.pdf)   
+[Tests 2.txt](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app214-Stock/tests/Java%20Printing%202.pdf)
+[Tests 3.txt](https://github.com/BNU-CO452/bluej-apps21-Nackshayan/blob/master/app214-Stock/tests/Java%20Printing%203.pdf)   
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
